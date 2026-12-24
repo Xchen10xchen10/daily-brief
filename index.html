@@ -68,6 +68,15 @@
   .sim-card .r-row{display:flex;align-items:center;gap:8px;font-size:12px}
   .sim-card .r-l{color:#9da7b3;flex-shrink:0}
   .sim-card .r-sub{font-size:11px;color:#9da7b3;margin-top:4px;border-top:1px dashed rgba(210,153,34,.35);padding-top:4px}
+  .sim-card .bk-tbl{width:100%;border-collapse:collapse;margin-top:6px;font-size:12px}
+  .sim-card .bk-tbl th{color:#9da7b3;font-weight:500;font-size:11px;text-align:right;padding:3px 6px;border-bottom:1px solid rgba(210,153,34,.4);white-space:nowrap}
+  .sim-card .bk-tbl th:first-child{text-align:left}
+  .sim-card .bk-tbl td{padding:5px 6px;border-bottom:1px dashed rgba(255,255,255,.08);white-space:nowrap}
+  .sim-card .bk-tbl tbody tr:last-child td{border-bottom:none}
+  .sim-card .bk-tbl td.bk{text-align:left;color:#c9d1d9;font-weight:600}
+  .sim-card .bk-tbl td.bk-c{text-align:right;color:#9da7b3;font-variant-numeric:tabular-nums}
+  .sim-card .bk-tbl td.bk-n{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+  .sim-card .bk-tbl td.bk-e{text-align:left;color:#ff5b5b;font-weight:700}
   .hot{font-size:12px;color:#c9d1d9;background:#1c2128;border:1px solid #21262d;border-radius:10px;padding:11px;line-height:1.75;max-width:920px}
   .summary{background:linear-gradient(135deg,rgba(88,166,255,.16),rgba(29,158,117,.12));border:1px solid rgba(88,166,255,.3);border-radius:14px;padding:14px}
   .summary p{font-size:12.5px;color:#e6edf3;line-height:1.8}
@@ -144,10 +153,8 @@
     <div class="r-row"><span class="tag-sell">卖出</span><span style="flex:1"><b class="op-tk">美股</b> <b class="op-tk">无</b></span></div><div class="r-row" style="font-size:12px;color:#9da7b3;flex-wrap:wrap;gap:6px"><span class="r-l" style="min-width:56px;color:#9da7b3;font-weight:600">账本</span><span style="flex:1"><b class="op-tk">持仓中 · 无熔断（定稿口径）</b> <span style="color:#9da7b3">（账本截至 2026-12-23 · 下一调仓 2027-03-15）</span></span></div><div class="r-row" style="font-size:12px;color:#d29922;flex-wrap:wrap;gap:6px"><span class="r-l" style="min-width:56px;color:#d29922;font-weight:600">调仓</span><span style="flex:1">下次 13 周调仓：2027-03-15（约 12 周后） <span style="color:#9da7b3">（estimate(下一锚点周组 1015，wdate≈2027-03-19 所在周的周一；遇周一休市顺延)）</span></span></div>
   </div></div>
     <div class="sim-card"><div class="r-h">📊 As of Today · 2026-12-24 07:30 BJ</div>
-    <div class="r-row"><span class="r-l">🇨🇳 A股</span><span style="color:#9da7b3;font-weight:700">账本 +0.00%</span><span style="color:#6e7681;font-size:11px">（大盘股量化交易策略 · 规则 V5.1 · 2026-12-24 起）</span><span class="r-l" style="margin-left:auto"><span class="pos-chip"><svg width="34" height="34" viewBox="0 0 34 34" style="vertical-align:middle;margin-right:2px"><circle cx="17" cy="17" r="15.0" fill="none" stroke="#30363d" stroke-width="7"/><circle cx="17" cy="17" r="15.0" fill="none" stroke="#d29922" stroke-width="7" stroke-dasharray="0.00 94.25" stroke-dashoffset="23.56" transform="rotate(-90 17 17)"/></svg>仓位 <b>0%</b></span></span></div><div class="r-row"><span class="r-l">持仓</span><span><b>空仓</b></span></div>
-    <div class="r-row"><span class="r-l">🇺🇸 美股稳健策略</span><span style="color:#ff5b5b;font-weight:700">盈亏 +4.39%</span><span style="color:#9da7b3;margin-left:10px;font-size:11px">2026 YTD +68.64% · 持仓中 · 无熔断（定稿口径） · 调仓 2027-03-15 · 账本截至 2026-12-23</span><span class="r-l" style="margin-left:auto"><span class="pos-chip"><svg width="34" height="34" viewBox="0 0 34 34" style="vertical-align:middle;margin-right:2px"><circle cx="17" cy="17" r="15.0" fill="none" stroke="#30363d" stroke-width="7"/><circle cx="17" cy="17" r="15.0" fill="none" stroke="#d29922" stroke-width="7" stroke-dasharray="90.95 94.25" stroke-dashoffset="23.56" transform="rotate(-90 17 17)"/></svg>仓位 <b>96%</b></span></span></div>
-    <div class="r-row" style="border-top:1px dashed rgba(255,255,255,.10);padding-top:8px;margin-top:2px"><span class="r-l">📒 A股账本</span><span style="color:#9da7b3;font-size:12px">大盘股量化交易策略（规则 V5.1） · 2026-12-24 起 · 成交价=开盘5分钟均价 · 信号日 <b style="color:#d29922">2026-12-23</b> → 交易日 <b style="color:#d29922">2026-12-24</b> · 沪深300 state=65.0（中间状态 · 闸门放行）</span></div>
-    <div class="r-sub">假设性回放，未向实盘提交历史订单。</div></div>
+    <table class="bk-tbl"><thead><tr><th>账本</th><th>起始</th><th>当前盈亏</th><th>2026 YTD</th><th>仓位</th></tr></thead>
+    <tbody><tr><td class="bk">📒 大盘股量化交易策略</td><td class="bk-c">2026-12-24</td><td class="bk-n" style="color:#9da7b3">+0.00%</td><td class="bk-n" style="color:#9da7b3">+0.00%</td><td class="bk-n">0%</td></tr><tr><td class="bk">🎯 A股中小盘纯量化</td><td class="bk-c">2026-12-25</td><td class="bk-n" style="color:#9da7b3">+0.00%</td><td class="bk-n" style="color:#9da7b3">+0.00%</td><td class="bk-n">0%</td></tr><tr><td class="bk">🇺🇸 美股稳健策略</td><td class="bk-c">2026-08-10</td><td class="bk-n" style="color:#ff5b5b">+4.39%</td><td class="bk-n" style="color:#ff5b5b">+68.64%</td><td class="bk-n">96%</td></tr></tbody></table></div>
     
     <div class="sec-t">跨市场波动动因</div>
     <div class="hot"><b>A股回调加深，资金转向防御与资源｜美股齐涨</b>：A股今日 上证指数 -0.68%、深证成指 -1.73%、创业板指 -2.52%（齐跌）；申万二级领涨 渔业(+2.23%)、股份制银行Ⅱ(+1.60%)、城商行Ⅱ(+1.32%)，领跌 元件(-5.20%)、教育(-5.08%)、通信设备(-4.70%)——资金在 渔业、股份制银行Ⅱ、城商行Ⅱ 一侧集中，元件、教育、通信设备 承压。美股（2026-12-23）usDJI +0.65%、usINX +0.82%、usIXIC +1.14%（齐涨）。</div>
